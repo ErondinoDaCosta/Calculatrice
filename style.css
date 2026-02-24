@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: aqua;
+    width: 350px;
+    height: 600px;
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+}
+
+
+.calcul h2 {
+    background-color: antiquewhite;
+    border-radius: 90px;
+    align-items: center;
+    width: 180px;
+    height: 50px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+    margin-left: 50px;
+    margin-right: 50px;
+
+}
+
+.trice h2 {
+    background-color: blue;
+    width: 200px;
+    height: 50px;
+    justify-content: center;
+
+}
+
+.button-A button {
+    background-color: blueviolet;
+    height: 50px;
+    width: 50px;
+    margin-top: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+
+}
+
+.button-B button {
+    background-color: blueviolet;
+    height: 50px;
+    width: 50px;
+    margin-top: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.button-C button {
+    background-color: blueviolet;
+    height: 50px;
+    width: 50px;
+    margin-top: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.button-D button {
+    background-color: blueviolet;
+    height: 50px;
+    width: 50px;
+    margin-top: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: azure;
+}
