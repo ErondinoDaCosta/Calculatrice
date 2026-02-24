@@ -4,9 +4,9 @@
 }
 
 .container {
-    background-color: aqua;
-    width: 350px;
-    height: 600px;
+    background-color: black;
+    width: 340px;
+    height: 500px;
     border-radius: 20px;
     position: absolute;
     top: 50%;
@@ -17,64 +17,124 @@
 
 .calcul h2 {
     background-color: antiquewhite;
-    border-radius: 90px;
+    border-radius: 100%;
     align-items: center;
     width: 180px;
     height: 50px;
     margin-top: 15px;
     margin-bottom: 15px;
     align-items: center;
-    margin-left: 50px;
-    margin-right: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    margin-left: 73px;
+    border: 2px solid  #22C55E ;
+
 
 }
 
 .trice h2 {
-    background-color: blue;
+    background-color: #808080;
     width: 200px;
     height: 50px;
+    display: flex;
     justify-content: center;
+    align-items: center;
+    margin-left: 60px;
+    color: white;
+    font-size: 20px;
+    border: 2px solid  #22C55E;
+    border-radius: 5px;
 
 }
 
 .button-A button {
-    background-color: blueviolet;
     height: 50px;
     width: 50px;
     margin-top: 20px;
     border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin-left: 25px;
+    border: 2px solid #22C55E;
+    background-color: gainsboro;
+    cursor: pointer;
     font-size: 20px;
+
 
 }
 
 .button-B button {
-    background-color: blueviolet;
     height: 50px;
     width: 50px;
     margin-top: 20px;
     border-radius: 50%;
     font-size: 20px;
+    margin-left: 25px;
+    border: 2px solid #22C55E;
+    background-color: #3b3c3c;
+    cursor: pointer;
+
 }
 
 .button-C button {
-    background-color: blueviolet;
     height: 50px;
     width: 50px;
     margin-top: 20px;
     border-radius: 50%;
     font-size: 20px;
+    margin-left: 25px;
+    border: 2px solid #22C55E;
+    background-color: #3b3c3c;
+    cursor: pointer;
+
 }
 
 .button-D button {
-    background-color: blueviolet;
     height: 50px;
     width: 50px;
     margin-top: 20px;
     border-radius: 50%;
     font-size: 20px;
     cursor: pointer;
+    margin-left: 25px;
+    border: 2px solid #22C55E;
+    background-color: #3b3c3c;
+
 }
 
-button:hover{
+
+
+.button-E {
+    width: 120px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 30px;
+    border-radius: 40px;
+    font-size: 20px;
+    border: 2px solid #22C55E;
+    background-color: #3b3c3c;
+    cursor: pointer;
+
+}
+
+.button-F {
+    margin-left: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    background-color: #3b3c3c;
+    border: 2px solid #22C55E;
+    cursor: pointer;
+}
+
+button:hover {
     background-color: azure;
+    transition: 0.5s;
+}
+
+button.orange{
+    background-color: orange;
 }
